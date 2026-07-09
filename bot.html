@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>ARA.eco</title>
+</head>
+<body>
+
+<h1>🌳 ARA.eco</h1>
+
+<button onclick="startBot()">Bot bilan bog'lanish</button>
+
+<p id="natija"></p>
+
+<script>
+async function startBot() {
+    const javob = await fetch("https://sizning-serveringiz.com/start");
+    const data = await javob.text();
+    document.getElementById("natija").innerHTML = data;
+}
+</script>
+
+</body>
+</html>
